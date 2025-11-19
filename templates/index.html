@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cement King UZ - Ваш Надежный Партнер</title>
+    <link rel="icon" type="image/png" href="/static/images/logo.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --primary-gold: #FFD700;
+            --secondary-silver: #C0C0C0;
+            --dark-background: #1a1a1a;
+            --darker-background: #0d0d0d;
+        }
+
+        body {
+            background-color: var(--dark-background);
+            color: #E0E0E0;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .gold-text {
+            color: var(--primary-gold);
+        }
+
+        .silver-text {
+            color: var(--secondary-silver);
+        }
+
+        .border-gold {
+            border-color: var(--primary-gold);
+        }
+
+        .button-gold {
+            background-color: var(--primary-gold);
+            color: var(--darker-background);
+            transition: all 0.3s ease;
+        }
+
+        .button-gold:hover {
+            background-color: #e6c200;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 15px rgba(255, 215, 0, 0.4);
+        }
+
+        .card-shadow {
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .section-heading {
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        .section-heading::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--primary-gold);
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body class="antialiased leading-relaxed">
+
+<header class="bg-darker-background py-4 shadow-lg sticky top-0 z-50" style="
+    background: #1a1a1a;">
+    <div class="container mx-auto px-4 flex justify-between items-center">
+        <a href="#" class="flex items-center space-x-2">
+            <img src="/static/images/logo.png" alt="Cement King UZ Logo" class="h-10">
+            <span class="text-2xl font-bold gold-text">Cement King UZ</span>
+        </a>
+        <button id="mobile-menu-button" class="lg:hidden text-primary-gold focus:outline-none">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                 xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+        </button>
+        <nav id="mobile-menu"
+             class="hidden absolute top-full left-0 w-full bg-darker-background p-4 lg:static lg:block lg:w-auto">
+            <ul class="flex flex-col lg:flex-row lg:space-x-8 space-y-4 lg:space-y-0 text-center">
+                <li><a href="#hero" class="block text-lg silver-text hover:gold-text transition duration-300 py-2">Главная</a>
+                </li>
+                <li><a href="#about-cement"
+                       class="block text-lg silver-text hover:gold-text transition duration-300 py-2">О цементе</a></li>
+                <li><a href="#advantages"
+                       class="block text-lg silver-text hover:gold-text transition duration-300 py-2">Преимущества</a>
+                </li>
+                <li><a href="#reviews" class="block text-lg silver-text hover:gold-text transition duration-300 py-2">Отзывы</a>
+                </li>
+                <li><a href="#contact" class="block text-lg silver-text hover:gold-text transition duration-300 py-2">Контакты</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section id="hero" class="relative h-screen flex items-center justify-center text-center p-4 overflow-hidden">
+    <div class="absolute inset-0 bg-cover bg-center opacity-20"
+         style="background-image: url('https://via.placeholder.com/1920x1080/0d0d0d/808080?text=Cement+Background');"></div>
+    <div class="relative z-10 max-w-2xl mx-auto">
+        <img src="/static/images/logo.png" alt="Cement King UZ Logo" class="mx-auto w-48 md:w-64 animate-bounce">
+        <h1 class="text-4xl md:text-6xl font-extrabold gold-text mt-6 mb-4 drop-shadow-lg">
+            <span class="silver-text">CEMENT</span> KING <span class="silver-text">UZ</span>
+        </h1>
+        <p class="text-xl md:text-2xl silver-text mb-8">
+            Ваш надежный партнер в мире качественного цемента.
+        </p>
+        <a href="#about-cement" class="button-gold px-8 py-3 rounded-full text-xl font-semibold inline-block shadow-lg">
+            Узнать больше
+        </a>
+    </div>
+</section>
+
+<section id="about-cement" class="py-16 px-4 bg-darker-background text-center">
+    <div class="container mx-auto max-w-4xl">
+        <h2 class="text-3xl md:text-4xl font-bold silver-text mb-12 section-heading">О Цементе и Его Видах</h2>
+        <p class="text-lg mb-12 leading-relaxed">
+            Цемент — это не просто строительный материал, это основа любого прочного и долговечного сооружения. В
+            "Cement King UZ" мы предлагаем широкий ассортимент высококачественного цемента, соответствующего всем
+            стандартам.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-dark-background p-6 rounded-lg card-shadow border border-gold transform transition duration-300 hover:scale-105">
+                <img src="/static/images/portland.png" alt="Портландцемент"
+                     class="mx-auto mb-4 w-20 h-20 rounded-full object-cover border-2 border-silver-text">
+                <h3 class="text-2xl font-semibold gold-text mb-3">Портландцемент</h3>
+                <p class="text-sm silver-text leading-relaxed">
+                    Самый распространенный вид цемента, используемый для бетона, железобетона, штукатурки и кладки.
+                    Отличается высокой прочностью и универсальностью.
+                </p>
+            </div>
+            <div class="bg-dark-background p-6 rounded-lg card-shadow border border-gold transform transition duration-300 hover:scale-105">
+                <img src="/static/images/shaffof-portland.png" alt="Быстротвердеющий цемент"
+                     class="mx-auto mb-4 w-20 h-20 rounded-full object-cover border-2 border-silver-text">
+                <h3 class="text-2xl font-semibold gold-text mb-3"> Shaffof Portland</h3>
+                <p class="text-sm silver-text leading-relaxed">
+                    Это высококачественный портландцемент, предназначенный для широкого спектра строительных работ.
+                    Он обеспечивает прочность, долговечность и надежность конструкций, возводимых с его использованием.
+                </p>
+            </div>
+            <div class="bg-dark-background p-6 rounded-lg card-shadow border border-gold transform transition duration-300 hover:scale-105">
+                <img src="/static/images/west.png" alt="Высокопрочный цемент"
+                     class="mx-auto mb-4 w-20 h-20 rounded-full object-cover border-2 border-silver-text">
+                <h3 class="text-2xl font-semibold gold-text mb-3">West цемент</h3>
+                <p class="text-sm silver-text leading-relaxed">
+                    Цемент West - это проверенный временем строительный материал,
+                    который станет вашим надежным партнером в любом строительном проекте.
+                </p>
+            </div>
+            <div class="bg-dark-background p-6 rounded-lg card-shadow border border-gold transform transition duration-300 hover:scale-105">
+                <img src="/static/images/akkerman.png" alt="Морозостойкий цемент"
+                     class="mx-auto mb-4 w-20 h-20 rounded-full object-cover border-2 border-silver-text">
+                <h3 class="text-2xl font-semibold gold-text mb-3">Akkerman цемент</h3>
+                <p class="text-sm silver-text leading-relaxed">
+                    Цемент Akkermann: Надежность и качество для ваших строительных проектов.
+                    Известный производитель цемента, предлагающий широкий ассортимент продукции для различных
+                    строительных задач.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="advantages" class="py-16 px-4 bg-dark-background text-center">
+    <div class="container mx-auto max-w-4xl">
+        <h2 class="text-3xl md:text-4xl font-bold gold-text mb-12 section-heading">Наши Преимущества</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-darker-background p-6 rounded-lg card-shadow border-l-4 border-gold text-left">
+                <h3 class="text-2xl font-semibold silver-text mb-3">Высочайшее Качество</h3>
+                <p class="text-md leading-relaxed">
+                    Мы предлагаем только сертифицированный цемент, соответствующий мировым стандартам качества и ГОСТам.
+                </p>
+            </div>
+            <div class="bg-darker-background p-6 rounded-lg card-shadow border-l-4 border-gold text-left">
+                <h3 class="text-2xl font-semibold silver-text mb-3">Широкий Ассортимент</h3>
+                <p class="text-md leading-relaxed">
+                    У нас вы найдете цемент для любых строительных нужд, от фундаментов до отделочных работ.
+                </p>
+            </div>
+            <div class="bg-darker-background p-6 rounded-lg card-shadow border-l-4 border-gold text-left">
+                <h3 class="text-2xl font-semibold silver-text mb-3">Надежная Доставка</h3>
+                <p class="text-md leading-relaxed">
+                    Оперативная и бережная доставка по всему Ташкенту, точно в срок.
+                </p>
+            </div>
+            <div class="bg-darker-background p-6 rounded-lg card-shadow border-l-4 border-gold text-left">
+                <h3 class="text-2xl font-semibold silver-text mb-3">Конкурентные Цены</h3>
+                <p class="text-md leading-relaxed">
+                    Предлагаем лучшие цены на рынке без компромиссов в качестве.
+                </p>
+            </div>
+            <div class="bg-darker-background p-6 rounded-lg card-shadow border-l-4 border-gold text-left">
+                <h3 class="text-2xl font-semibold silver-text mb-3">Профессиональная Консультация</h3>
+                <p class="text-md leading-relaxed">
+                    Наши специалисты помогут выбрать оптимальный тип цемента для вашего проекта.
+                </p>
+            </div>
+            <div class="bg-darker-background p-6 rounded-lg card-shadow border-l-4 border-gold text-left">
+                <h3 class="text-2xl font-semibold silver-text mb-3">Ориентация на Клиента</h3>
+                <p class="text-md leading-relaxed">
+                    Мы ценим каждого клиента и стремимся к долгосрочному сотрудничеству.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="reviews" class="py-16 px-4 bg-darker-background text-center">
+    <div class="container mx-auto max-w-4xl">
+        <h2 class="text-3xl md:text-4xl font-bold silver-text mb-12 section-heading">Отзывы Клиентов</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-dark-background p-6 rounded-lg card-shadow border-t-4 border-gold">
+                <p class="text-lg italic mb-4">Всегда заказываем цемент у Cement King UZ. Качество на высоте, а
+                    доставка всегда точно в срок. Очень довольны!</p>
+                <div class="flex items-center justify-center space-x-3">
+                    <img src="/static/images/alisher.png" alt="Client 1"
+                         class="w-12 h-12 rounded-full object-cover border-2 border-silver-text">
+                    <span class="font-semibold gold-text">Алишер К.</span>
+                </div>
+            </div>
+            <div class="bg-dark-background p-6 rounded-lg card-shadow border-t-4 border-gold">
+                <p class="text-lg italic mb-4">Профессиональный подход и широкий выбор цемента. Консультанты помогли
+                    выбрать идеальный вариант для моего проекта.</p>
+                <div class="flex items-center justify-center space-x-3">
+                    <img src="/static/images/asadbek.png" alt="Client 2"
+                         class="w-12 h-12 rounded-full object-cover border-2 border-silver-text">
+                    <span class="font-semibold gold-text">Асадбек С.</span>
+                </div>
+            </div>
+            <div class="bg-dark-background p-6 rounded-lg card-shadow border-t-4 border-gold">
+                <p class="text-lg italic mb-4">Отличные цены и невероятная прочность цемента. Мои объекты стоят как
+                    скала благодаря Cement King UZ!</p>
+                <div class="flex items-center justify-center space-x-3">
+                    <img src="/static/images/farxad.png" alt="Client 3"
+                         class="w-12 h-12 rounded-full object-cover border-2 border-silver-text">
+                    <span class="font-semibold gold-text">Фархад Р.</span>
+                </div>
+            </div>
+            <div class="bg-dark-background p-6 rounded-lg card-shadow border-t-4 border-gold">
+                <p class="text-lg italic mb-4">Искал надежного поставщика, и Cement King UZ полностью оправдал
+                    ожидания. Рекомендую всем строителям!</p>
+                <div class="flex items-center justify-center space-x-3">
+                    <img src="/static/images/muhammad.png" alt="Client 4"
+                         class="w-12 h-12 rounded-full object-cover border-2 border-silver-text">
+                    <span class="font-semibold gold-text">Мухаммад И.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="py-16 px-4 bg-dark-background text-center">
+    <div class="container mx-auto max-w-2xl">
+        <h2 class="text-3xl md:text-4xl font-bold gold-text mb-12 section-heading">Свяжитесь с Нами</h2>
+        <p class="text-lg silver-text mb-8">
+            Готовы обсудить ваш проект или сделать заказ? Заполните форму ниже, и мы свяжемся с вами в ближайшее время.
+        </p>
+
+        <div class="mb-12 rounded-lg overflow-hidden card-shadow border border-gold">
+            <h3 class="text-xl font-semibold gold-text py-4 bg-darker-background">Наше Местоположение</h3>
+            <div class="relative w-full" style="padding-bottom: 75%;">
+                <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m13!1m8!1m3!1d12136.875789352614!2d69.22120682208278!3d41.39400071802911!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNDHCsDIzJzQ4LjUiTiA2OcKwMTMnMzQuMyJF!5e0!3m2!1sru!2s!4v1754661172771!5m2!1sru!2s"
+                        width="100%"
+                        height="100%"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        class="absolute top-0 left-0"
+                ></iframe>
+            </div>
+            <p class="text-sm silver-text py-3 bg-darker-background">Мы ждем вас по адресу: г. Ташкент, Ориентир Келес,
+                123</p>
+        </div>
+        <div class="bg-darker-background p-8 rounded-lg card-shadow border border-gold">
+            <form id="contact-form" class="space-y-5">
+                <div>
+                    <label for="name"></label>
+                    <input type="text" id="name" name="name" placeholder="Ваше Имя"
+                           class="w-full py-2.5 px-4 rounded-full bg-dark-background border border-silver-text focus:border-gold focus:ring-1 focus:ring-gold text-black placeholder-silver-text outline-none transition duration-300"
+                           required>
+                </div>
+                <div>
+                    <label for="phone"></label>
+                    <input type="tel" id="phone" name="phone" placeholder="Ваш Телефон"
+                           class="w-full py-2.5 px-4 rounded-full bg-dark-background border border-silver-text focus:border-gold focus:ring-1 focus:ring-gold text-black placeholder-silver-text outline-none transition duration-300">
+                </div>
+                <div>
+                    <label for="message"></label>
+                    <input id="message" name="message"
+                              placeholder="Ваш комментарий"
+                              class="w-full py-3 px-4 rounded-2xl bg-dark-background border border-silver-text focus:border-gold focus:ring-1 focus:ring-gold text-black placeholder-silver-text outline-none transition duration-300"
+                              required>
+                </div>
+                <button type="submit"
+                        class="button-gold w-full py-3 rounded-full text-xl font-semibold transition duration-300 hover:opacity-90">
+                    Отправить Сообщение
+                </button>
+            </form>
+
+
+            <div id="form-messages" class="mt-4 text-center"></div>
+            <div class="mt-8 text-silver-text">
+                <h3 class="text-xl font-semibold gold-text mb-4">Или свяжитесь с нами напрямую:</h3>
+                <p class="mb-2"><strong>Телефон:</strong> +998983033208 +998991713208</p>
+                <p class="mb-2"><strong>Email:</strong> zoirovm947@gmail.com</p>
+                <p class="mb-2"><strong>Адрес:</strong> г. Ташкент, Ориентир келес</p>
+                <div class="flex justify-center space-x-6 mt-6">
+                    <a href="https://t.me/+nY_1XxibyfBkNDU6"
+                       class="text-silver-text hover:gold-text transition duration-300">
+                        <img src="/static/images/telegram.png" alt="Telegram" class="w-8 h-8"/>
+                    </a>
+
+                    <a href="https://www.instagram.com/cementking_uz?igsh=cmxrZGEycnZkNDBh"
+                       class="text-silver-text hover:gold-text transition duration-300">
+                        <img src="/static/images/instagram.png" alt="Instagram" class="w-8 h-8"/>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-darker-background py-8 text-center text-silver-text">
+    <div class="container mx-auto px-4">
+        <p>&copy; 2025 Cement King UZ. Все права защищены.</p>
+        <p class="mt-2 text-sm">Создано с Yasa.uz.</p>
+    </div>
+</footer>
+
+<script>
+    document.getElementById('mobile-menu-button').onclick = function () {
+        document.getElementById('mobile-menu').classList.toggle('hidden');
+    };
+
+    document.querySelectorAll('#mobile-menu a').forEach(item => {
+        item.addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.add('hidden');
+        });
+    });
+
+    document.getElementById('contact-form').addEventListener('submit', async function (event) {
+        event.preventDefault();
+
+        const form = event.target;
+        const formData = new FormData(form);
+        const data = {};
+        for (let [key, value] of formData.entries()) {
+            data[key] = value;
+        }
+
+        const fastapiUrl = "/submit_lead";
+
+        const messagesDiv = document.getElementById('form-messages');
+
+        messagesDiv.innerHTML = '';
+        messagesDiv.classList.remove('text-green-500', 'text-red-500');
+
+        try {
+            const response = await fetch(fastapiUrl, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(data)
+            });
+
+            const result = await response.json();
+
+            if (response.ok) {
+                messagesDiv.textContent = result.message || "Заявка успешно отправлена!";
+                messagesDiv.classList.add('text-green-500', 'font-semibold');
+                form.reset();
+            } else {
+                messagesDiv.textContent = result.detail || "Произошла ошибка при отправке заявки. Попробуйте позже.";
+                messagesDiv.classList.add('text-red-500', 'font-semibold');
+                console.error('Ошибка при отправке формы:', result);
+            }
+        } catch (error) {
+            messagesDiv.textContent = "Не удалось соединиться с сервером. Проверьте ваше подключение или повторите попытку.";
+            messagesDiv.classList.add('text-red-500', 'font-semibold');
+            console.error('Ошибка сети или сервера:', error);
+        }
+    });
+</script>
+</body>
+</html>
